@@ -162,7 +162,6 @@ export const portada = () => `
     <div align=center><a href='https://www.counter12.com'><img src='https://www.counter12.com/img-xd2Dz5bd564x8Db3-38.gif' border='0' alt='free counter'></a><script type='text/javascript' src='https://www.counter12.com/ad.js?id=xd2Dz5bd564x8Db3'></script></div>
   </div>
   <footer class="ai-disclaimer">
-    <p class="ai-disclaimer-titulo">Sobre el uso de Inteligencia Artificial en este proyecto</p>
     <p>Este sitio es una versión restaurada de Chupis, una antigua página de MSN Groups.</p>
   </footer>
 `;
